@@ -1,6 +1,6 @@
 module go.flipt.io/flipt
 
-go 1.21
+go 1.24.0
 
 require (
 	cloud.google.com/go/storage v1.39.1
@@ -80,7 +80,7 @@ require (
 	golang.org/x/exp v0.0.0-20240325151524-a685a6edb6d8
 	golang.org/x/net v0.23.0
 	golang.org/x/oauth2 v0.18.0
-	golang.org/x/sync v0.6.0
+	golang.org/x/sync v0.19.0
 	google.golang.org/genproto/googleapis/api v0.0.0-20240325203815-454cdb8f5daa
 	google.golang.org/grpc v1.63.2
 	google.golang.org/protobuf v1.33.0
